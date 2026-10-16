@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance25 Shot Director"
+  short_description: "Help with Seedance25 Shot Director tasks"
+  default_prompt: "Use $seedance25-shot-director to prepare the requested film production work for this project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Cinematographer"
+  short_description: "Help with Film Cinematographer tasks"
+  default_prompt: "Use $film-cinematographer to prepare the requested film production work for this project."

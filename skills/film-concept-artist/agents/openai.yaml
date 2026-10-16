@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Concept Artist"
+  short_description: "Help with Film Concept Artist tasks"
+  default_prompt: "Use $film-concept-artist to prepare the requested film production work for this project."

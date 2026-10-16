@@ -1,0 +1,82 @@
+{
+  "reviewed": "2026-10-15",
+  "sources": [
+    {
+      "path": "CINEDANCE_SKILL",
+      "sha256": "21cbc91a37f18c6ca88a532395de8bfbe96967677ff31aa4a787c50d5328ecaf",
+      "bytes": 32752
+    },
+    {
+      "path": "ACTING_SKILL",
+      "sha256": "b9fd5f3c090c365bbb48991e68ea42a94b895b983db92077e3bc6cf1ad53d122",
+      "bytes": 24796
+    },
+    {
+      "path": "HUNGER_screenplay_EN",
+      "sha256": "dde0b4e0a1c3e6f848907b12fa02e7eda4b62dc5c6b09d8251ffe3775f61c9b8",
+      "bytes": 41717,
+      "archive_members": [
+        "[Content_Types].xml",
+        "_rels/.rels",
+        "docProps/core.xml",
+        "docProps/app.xml",
+        "word/document.xml",
+        "word/_rels/document.xml.rels",
+        "word/styles.xml",
+        "word/stylesWithEffects.xml",
+        "word/settings.xml",
+        "word/webSettings.xml",
+        "word/fontTable.xml",
+        "word/theme/theme1.xml",
+        "customXml/item1.xml",
+        "customXml/_rels/item1.xml.rels",
+        "customXml/itemProps1.xml",
+        "word/numbering.xml",
+        "word/footer1.xml",
+        "docProps/thumbnail.jpeg"
+      ]
+    },
+    {
+      "path": "CINEDANCE HIGGSFIELD SKILL (1).skill",
+      "sha256": "cb72983b6ff0598476a5b2610edea594ab57f09d783d62ab42776a402e18b4f7",
+      "bytes": 14019,
+      "archive_members": [
+        "cinedance/",
+        "cinedance/references/",
+        "cinedance/references/blocking.md",
+        "cinedance/references/physics-lighting.md",
+        "cinedance/references/optics.md",
+        "cinedance/SKILL.md"
+      ]
+    },
+    {
+      "path": "tig-scene-engine (1).skill",
+      "sha256": "e2fd199e2796bf2d8a86b75fde0aca92bfc8af80ee4912392c2adf85992f358b",
+      "bytes": 6146,
+      "archive_members": [
+        "tig-scene-engine/SKILL.md"
+      ]
+    },
+    {
+      "path": "tig-acting-task (1).skill",
+      "sha256": "a6ec342b63701b6fc8b6c71c7261c443324597f91aae9f2fb3674b60283884a8",
+      "bytes": 5230,
+      "archive_members": [
+        "tig-acting-task/SKILL.md"
+      ]
+    },
+    {
+      "path": "tig-diagram (1).skill",
+      "sha256": "558582f8279772243d774707587fd6ef073c87b9ddc8ca34981833734c97ec9a",
+      "bytes": 6374,
+      "archive_members": [
+        "tig-blocking-map/",
+        "tig-blocking-map/SKILL.md"
+      ]
+    },
+    {
+      "path": "Pasted text.txt",
+      "sha256": "258cbb1bdc5eba76131975ca4551422e7f7ec49e3a7334730684bab00966324c"
+    }
+  ]
+}

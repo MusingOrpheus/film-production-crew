@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Production Qa"
+  short_description: "Help with Film Production Qa tasks"
+  default_prompt: "Use $film-production-qa to prepare the requested film production work for this project."

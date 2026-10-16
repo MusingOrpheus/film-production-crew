@@ -1,0 +1,4 @@
+interface:
+  display_name: "Topview Script Editor"
+  short_description: "Help with Topview Script Editor tasks"
+  default_prompt: "Use $topview-script-editor to prepare the requested film production work for this project."

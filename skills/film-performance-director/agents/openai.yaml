@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Performance Director"
+  short_description: "Help with Film Performance Director tasks"
+  default_prompt: "Use $film-performance-director to prepare the requested film production work for this project."

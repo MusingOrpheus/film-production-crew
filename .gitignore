@@ -1,0 +1,9 @@
+.validation-deps/
+.local/
+__pycache__/
+*.py[cod]
+*.whl
+.env
+.env.*
+!.env.example
+research/installation.json

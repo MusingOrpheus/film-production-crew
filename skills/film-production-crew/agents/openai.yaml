@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Production Crew"
+  short_description: "Help with Film Production Crew tasks"
+  default_prompt: "Use $film-production-crew to prepare the requested film production work for this project."

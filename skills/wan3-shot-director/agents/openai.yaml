@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wan3 Shot Director"
+  short_description: "Help with Wan3 Shot Director tasks"
+  default_prompt: "Use $wan3-shot-director to prepare the requested film production work for this project."

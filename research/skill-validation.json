@@ -1,0 +1,62 @@
+[
+  {
+    "skill": "film-cinematographer",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "film-concept-artist",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "film-creative-producer",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "film-performance-director",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "film-production-crew",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "film-production-qa",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "film-video-prompt-specialist",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "minimax-h3-shot-director",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "seedance20-mini-shot-director",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "seedance25-shot-director",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "topview-script-editor",
+    "valid": true,
+    "message": "Skill is valid!"
+  },
+  {
+    "skill": "wan3-shot-director",
+    "valid": true,
+    "message": "Skill is valid!"
+  }
+]

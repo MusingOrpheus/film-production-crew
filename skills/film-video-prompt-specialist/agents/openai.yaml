@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Video Prompt Specialist"
+  short_description: "Help with Film Video Prompt Specialist tasks"
+  default_prompt: "Use $film-video-prompt-specialist to prepare the requested film production work for this project."

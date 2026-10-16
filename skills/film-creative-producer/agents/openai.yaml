@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Creative Producer"
+  short_description: "Help with Film Creative Producer tasks"
+  default_prompt: "Use $film-creative-producer to prepare the requested film production work for this project."

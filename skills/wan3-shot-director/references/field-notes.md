@@ -1,5 +1,5 @@
 # Wan 3.0 evidence notebook
-Reviewed 2026-10-15. Reported model names/versions are those of the sources. Local render testing: none yet. The techniques below are candidates, not win-rate claims.
+Reviewed 2026-10-19; earlier source observations retain their dates. Reported model names/versions are those of the sources. Local render testing: none yet. The techniques below are candidates, not win-rate claims.
 
 ## Primary vendor contract
 [Alibaba prompt guide](https://www.alibabacloud.com/help/en/model-studio/wan3-video-generation-prompt-guide) and [usage guide](https://www.alibabacloud.com/help/en/model-studio/wan3-video-generation-guide).
@@ -27,4 +27,10 @@ One run per model/test; reports timed cuts working, plus framing drift from a fi
 These are our directing decisions, not experimentally established Wan-only laws. Map each trial to one potential failure. Do not transfer Wan 2.x sampler, CFG, LoRA or local-ComfyUI settings to hosted Wan 3.0 without evidence.
 
 ## Search exclusions
-Unattributed model-named SEO sites and copied official-guide summaries were not treated as primary experiments. No reliable standalone YouTube walkthrough was established in this research pass; no claim is made to have watched one.
+Unattributed model-named SEO sites and copied official-guide summaries were not treated as primary experiments. The 2026-10-15 pass did not establish a standalone YouTube walkthrough. The later Oxen review below is transcript-based; it does not claim full audiovisual inspection.
+
+## Provider guide: Venice (reviewed 2026-10-19)
+[Adapter notes](venice-adapter.md) separate Venice's reported limits from the reusable final-prompt pass. Treat the examples as guidance, not measured reliability. Verify Topview independently.
+
+## Provider demonstration: Oxen with Alibaba (reviewed 2026-10-19)
+[Timestamped transcript review](oxen-transcript-review.md) covers speaker/audio binding, timed multishot, narrow video repair and continuation. The skill incorporates these as conditional workflows with verification; no local render trial or performance ranking is implied.

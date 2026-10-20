@@ -34,3 +34,6 @@ Unattributed model-named SEO sites and copied official-guide summaries were not 
 
 ## Provider demonstration: Oxen with Alibaba (reviewed 2026-10-19)
 [Timestamped transcript review](oxen-transcript-review.md) covers speaker/audio binding, timed multishot, narrow video repair and continuation. The skill incorporates these as conditional workflows with verification; no local render trial or performance ranking is implied.
+
+## Provider guides: OpenArt and Morphic (reviewed 2026-10-19)
+[Review and provider boundaries](openart-morphic-notes.md). These supply preparation heuristics and QA questions, not controlled evidence of better output. Platform controls remain separated from the shared Wan instructions.

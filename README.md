@@ -42,6 +42,8 @@ Model names and available controls must be verified in the chosen provider. A pr
 - [Creator-source review](research/creator-source-review.md)
 - [Source names and hashes](research/source-manifest.json)
 - [Wan field notes and evidence levels](skills/wan3-shot-director/references/field-notes.md)
+- [Optional performance transfer and take repair](skills/film-production-crew/references/performance-transfer.md)
+- [Topview compatibility for performance transfer](skills/seedance25-shot-director/references/performance-transfer-topview.md)
 
 Research separates documented capabilities, creator testimony, and local experiments. Source archives and screenplays are not redistributed here. No general model-quality guarantee follows from a guide or an unrelated successful film.
 

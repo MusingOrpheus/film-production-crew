@@ -14,3 +14,5 @@ Maintain emotional carryover across cuts. Preserve the approved words; do not in
 
 For speech load [voice-bible.md](references/voice-bible.md). Stable identity and scene delivery are separate. Read [creator-methods.md](references/creator-methods.md) for provenance and limits of the adapted acting methods.
 Handoff: compact character tasks, exact dialogue, voice block version/hash, delivery cues, listening beats and acceptance checks. These are production directions, not newly established backstory.
+
+When a source performance is supplied, use [performance transfer](../film-production-crew/references/performance-transfer.md). Identify the timing and reactions to retain and the intended final voice. Restoring the source soundtrack preserves its speaker; prepare an approved character recording separately when that voice is wrong.

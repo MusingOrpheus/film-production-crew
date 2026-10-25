@@ -30,3 +30,5 @@ No autonomous paid testing budget is implied by building the crew. Honor existin
 For experiments use [experiment-protocol.md](references/experiment-protocol.md); results remain untested until outputs are actually reviewed.
 
 After a sequence has accepted takes, assemble before over-polishing isolated shots. Review coverage and pacing, repair demonstrated defects, then fine-cut and establish picture lock. New picture changes after lock require updating affected sound/color deliverables; this does not imply permission to spend or publish.
+
+For approved take repair or performance-guided character replacement, use [performance transfer](references/performance-transfer.md). Start with a direct edit candidate; add preprocessing only for a demonstrated need or authorized comparison. Preserve the selected project surface.

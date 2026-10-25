@@ -11,3 +11,5 @@ Keep requested structured settings out of prompt prose when that contract requir
 Use named stages unless exact timing is requested or needed. Map references explicitly and preserve their roles across the shot. Do not invent exclusions, score or subtitles the project did not ask for.
 For a narrow edit, name the source master, requested replacements and preserved content. For extension, describe the boundary and new action without replaying the source. Preserve exact dialogue and approved story.
 Output prompt, parameters, input-role map, provider evidence/date and acceptance rubric. Review actual results before calling an optimization successful.
+
+For performance transfer or character replacement from existing footage, read [the shared workflow](../film-production-crew/references/performance-transfer.md) and, when using Topview, [its compatibility notes](references/performance-transfer-topview.md). Distinguish actual draft completion from re-generation and upscaling; do not assume Seedance 2.0 Mini has 2.5 controls.

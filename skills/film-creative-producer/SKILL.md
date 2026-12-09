@@ -12,3 +12,5 @@ Deliver a source-to-shot map and a compact decision log. Each shot must earn its
 Use sibling film-production-crew/references/project-packet.md for the shared handoff. This role prepares decisions; actual direct application edits belong to topview-script-editor when Topview is the destination.
 
 For structural diagnosis, optionally examine goal, obstacle, tactic, reversal and the audience's changing interpretation. The supplied tig-scene-engine uses bespoke definitions; treat them as one lens. A scene can earn its place through relationship, comedy, atmosphere, anticipation or recovery. Do not enforce its fixed-goal/removal tests or obligatory reversal as universal failures. Name the weakest supported issue and propose the smallest repair without silently replacing approved pages.
+
+For a requested story edit, use the versioned [Gemini story pass](../film-production-crew/references/story-editing.md). In an opening, ask what the character needs now, what delay costs and what concrete detail changes the audience’s understanding. Record the writer or director’s decision in the project packet and send the approved beat to direction before changing coverage.

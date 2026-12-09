@@ -10,6 +10,7 @@ The twelve skills are reusable role instructions, not permanently running agents
 2. Create a project packet using [these fields](skills/film-production-crew/references/project-packet.md).
 3. Follow [the project setup guide](docs/project-setup.md).
 4. For Topview, read [the editor skill](skills/topview-script-editor/SKILL.md) and [production checks learned in practice](docs/topview-production-checks.md).
+5. For story diagnosis or a performance and blocking pass, use [Gemini story editing](skills/film-production-crew/references/story-editing.md) and [The Foy Way](skills/film-production-crew/references/foy-way.md).
 
 On the original workstation, all twelve skills are already installed in Codex. Invoke `$film-production-crew` and identify the project, source, intended result, and allowed actions. On another setup, install or provide the complete twelve-folder set in `skills/` together so sibling links remain valid. An agent can also read the coordinator directly from a clone of this repository. Application access still requires the appropriate connected tools; these files alone do not provide accounts, rendering APIs, or spending authorization.
 
@@ -41,6 +42,8 @@ Model names and available controls must be verified in the chosen provider. A pr
 - [QA contract](skills/film-production-qa/references/preflight-contract.md)
 - [Creator-source review](research/creator-source-review.md)
 - [Source names and hashes](research/source-manifest.json)
+- [Foyege research and viewing list](research/foyege-source-review.md)
+- [Foyege web source manifest](research/foyege-source-manifest.json)
 - [Wan field notes and evidence levels](skills/wan3-shot-director/references/field-notes.md)
 - [Optional performance transfer and take repair](skills/film-production-crew/references/performance-transfer.md)
 - [Topview compatibility for performance transfer](skills/seedance25-shot-director/references/performance-transfer-topview.md)

@@ -30,6 +30,12 @@ In an original two-person scene, Mara needs Eli to sign a transfer form before t
 
 Use a two-shot to establish the desk and the form’s movement, then give Mara’s reaction a reverse angle. If the audience needs the name to understand the turn, include a readable insert. On the silent test, check who is on each side of the desk, which hand touches the form and where Mara looks. In the edit, try letting “locker” finish over her reaction and check that her gaze and hand position carry into the insert.
 
+## Early rough-cut review
+
+As soon as the scene can be watched, editorial assembles it from the best available takes and clearly marked placeholders for missing coverage. Use temporary sound when it helps the exchange read. Watch the scene through before polishing individual shots. If possible, ask someone who hasn’t read the brief what changed and what tipped them off.
+
+The scene owner records what the cut needs next, such as a pickup, a longer reaction, an offscreen line or a small repair. Log the affected shot or take range, the reason, and who owns it. Keep the pass open for unresolved coverage. Use the existing production authorization for any additional generation.
+
 ## First project trial
 
 Use a 15–25 second original scene with two people, a visible turn and one geography or dialogue handoff worth testing. Evaluate any story revision separately. For the production comparison, use the same approved script, core references, model and budget for the current workflow and the adapted workflow. Log any extra planning time or diagnostic renders. Compare audience understanding of the turn, the cut’s continuity, usable seconds, attempts, total cost and repair time. If a difference matters, repeat with one variable changed to learn which technique helped. Use [the experiment protocol](experiment-protocol.md) for settings, review and evidence status.

@@ -16,7 +16,9 @@ Example request, with the brackets replaced:
 
 ## Work through the handoffs
 
-Approved source and beat map -> approved references -> shot specifications and voice identity -> model-specific prompts -> actual platform bindings -> saved readback -> QA -> authorized generation -> reviewed takes -> edit.
+Approved source and beat map -> approved references -> shot specifications and voice identity -> model-specific prompts -> actual platform bindings -> saved readback -> QA -> authorized generation -> reviewed takes -> early rough cut -> finishing.
+
+Ask editorial to [review the rough cut](../skills/film-production-crew/references/foy-way.md#early-rough-cut-review) once the scene plays with available takes and marked placeholders. Record any pickups, timing changes or repairs on the scene card before polishing.
 
 For development work, run the optional [Gemini story pass](../skills/film-production-crew/references/story-editing.md) before approving the beat map. Apply the directing and diagnostic steps in [The Foy Way](../skills/film-production-crew/references/foy-way.md) to scenes where performance or geography needs extra control. Log the selected in/out range and any continuity repair in the edit handoff.
 

@@ -6,6 +6,8 @@ Keep a `production/` area in the project workspace and fill the [project packet 
 
 Maintain the asset registry and Voice Bible with that project. Give each recurring character, location and prop a stable key; record image versions and actual platform media bindings. A script tag is not proof of an attached image.
 
+Use the project’s production area as the crew’s second brain. Link the current script, scene decisions, approved reference versions, shot briefs and reviewed takes. Keep each accepted change with the revision it affects. Start with one scene card and expand as the production uses it. [The Foy Way scene record](../skills/film-production-crew/references/foy-way.md#keep-one-scene-record)
+
 ## Start a pass
 
 Example request, with the brackets replaced:
@@ -14,7 +16,11 @@ Example request, with the brackets replaced:
 
 ## Work through the handoffs
 
-Approved source and beat map -> approved references -> shot specifications and voice identity -> model-specific prompts -> actual platform bindings -> saved readback -> QA -> authorized generation -> reviewed takes -> edit.
+Approved source and beat map -> approved references -> shot specifications and voice identity -> model-specific prompts -> actual platform bindings -> saved readback -> QA -> authorized generation -> reviewed takes -> early rough cut -> finishing.
+
+Ask editorial to [review the rough cut](../skills/film-production-crew/references/foy-way.md#early-rough-cut-review) once the scene plays with available takes and marked placeholders. Record any pickups, timing changes or repairs on the scene card before polishing.
+
+For development work, run the optional [Gemini story pass](../skills/film-production-crew/references/story-editing.md) before approving the beat map. Apply the directing and diagnostic steps in [The Foy Way](../skills/film-production-crew/references/foy-way.md) to scenes where performance or geography needs extra control. Log the selected in/out range and any continuity repair in the edit handoff.
 
 Use the roles that help the task. Delegation depends on user authorization and available tools; these files do not start background agents. If one agent performs every pass, identify the QA as self-review.
 

@@ -1,0 +1,222 @@
+{
+  "reviewed": "2026-12-09",
+  "notes": "Review status describes public material reached in the research session. Video metadata does not establish full playback or technique validation.",
+  "sources": [
+    {
+      "id": "vsc-course",
+      "title": "Foyege’s course",
+      "url": "https://vibeshot.club/courses/foyege-ai-filmmaking-tutorials",
+      "type": "creator_course",
+      "review_status": "written_content_reviewed",
+      "relevance": "Course index and six lessons"
+    },
+    {
+      "id": "vsc-beats",
+      "title": "Short drama beats",
+      "url": "https://vibeshot.club/courses/foyege-ai-filmmaking-tutorials/learn?lesson=c2110831-d8ac-4f23-a742-a8ff4d3758d0",
+      "type": "creator_lesson",
+      "review_status": "written_content_reviewed",
+      "relevance": "Opening structure and coverage"
+    },
+    {
+      "id": "vsc-skin",
+      "title": "Skin texture and light",
+      "url": "https://vibeshot.club/courses/foyege-ai-filmmaking-tutorials/learn?lesson=c0464f49-3fa5-44fe-84a1-23ca900e37b1",
+      "type": "creator_lesson",
+      "review_status": "written_content_reviewed",
+      "relevance": "Identity references, motivated highlights and turn test"
+    },
+    {
+      "id": "vsc-acting",
+      "title": "Acting fundamentals",
+      "url": "https://vibeshot.club/courses/foyege-ai-filmmaking-tutorials/learn?lesson=8c865b0a-6ec9-4e11-ba08-8eaabacb1396",
+      "type": "creator_lesson",
+      "review_status": "written_content_reviewed",
+      "relevance": "Timing, intent and visible behavior"
+    },
+    {
+      "id": "vsc-dialogue",
+      "title": "Two-person dialogue",
+      "url": "https://vibeshot.club/courses/foyege-ai-filmmaking-tutorials/learn?lesson=13f284fc-2e03-43d8-ac5b-4abd67ab1a59",
+      "type": "creator_lesson",
+      "review_status": "written_content_reviewed",
+      "relevance": "Speaking turns, interruptions and listening"
+    },
+    {
+      "id": "vsc-blocking",
+      "title": "Multi-person camera blocking",
+      "url": "https://vibeshot.club/courses/foyege-ai-filmmaking-tutorials/learn?lesson=d02dc077-58d5-4c05-973b-5072630cfcee",
+      "type": "creator_lesson",
+      "review_status": "written_content_reviewed",
+      "relevance": "Cast references, floor plan and camera blockout"
+    },
+    {
+      "id": "vsc-spatial",
+      "title": "Ensemble spatial troubleshooting",
+      "url": "https://vibeshot.club/courses/foyege-ai-filmmaking-tutorials/learn?lesson=256bf560-2463-4245-aae7-6af460ba1263",
+      "type": "creator_lesson",
+      "review_status": "written_content_reviewed",
+      "relevance": "Short silent tests and earliest-error diagnosis"
+    },
+    {
+      "id": "bilibili-beats",
+      "title": "Story beats",
+      "url": "https://www.bilibili.com/video/BV1Re8q6zEqQ/",
+      "type": "creator_video",
+      "review_status": "metadata_verified",
+      "relevance": "Companion demonstration"
+    },
+    {
+      "id": "bilibili-skin",
+      "title": "Skin and lighting",
+      "url": "https://www.bilibili.com/video/BV1NnhP6PEaR/",
+      "type": "creator_video",
+      "review_status": "metadata_verified",
+      "relevance": "Companion demonstration"
+    },
+    {
+      "id": "bilibili-acting",
+      "title": "Acting details",
+      "url": "https://www.bilibili.com/video/BV1Tnum6qEB5/",
+      "type": "creator_video",
+      "review_status": "metadata_verified",
+      "relevance": "Companion demonstration"
+    },
+    {
+      "id": "bilibili-dialogue",
+      "title": "Dialogue handoffs",
+      "url": "https://www.bilibili.com/video/BV1jLug6LEgp/",
+      "type": "creator_video",
+      "review_status": "metadata_verified",
+      "relevance": "Companion demonstration"
+    },
+    {
+      "id": "bilibili-blocking",
+      "title": "Ensemble blocking",
+      "url": "https://www.bilibili.com/video/BV1XggH63EeM/",
+      "type": "creator_video",
+      "review_status": "metadata_verified",
+      "relevance": "Companion demonstration"
+    },
+    {
+      "id": "bilibili-camera",
+      "title": "Blender camera movement",
+      "url": "https://www.bilibili.com/video/BV1Hhb56JE4P/",
+      "type": "creator_video",
+      "review_status": "metadata_verified",
+      "relevance": "Companion demonstration"
+    },
+    {
+      "id": "bilibili-blockout",
+      "title": "Blender blockout examples",
+      "url": "https://www.bilibili.com/video/BV1GPYj6nEo3/",
+      "type": "creator_video",
+      "review_status": "metadata_verified",
+      "relevance": "Companion demonstration"
+    },
+    {
+      "id": "bilibili-xinsheng",
+      "title": "Xinsheng",
+      "url": "https://www.bilibili.com/video/BV18kaS6zEt5/",
+      "type": "creator_video",
+      "review_status": "metadata_verified",
+      "relevance": "Creator’s original short"
+    },
+    {
+      "id": "phoenix",
+      "title": "Phoenix Tech interview",
+      "url": "https://original.ifeng.com/c/8yKwxTVO2B3",
+      "type": "creator_interview",
+      "review_status": "written_content_reviewed",
+      "relevance": "Reported Seedance use, continuity, auditioning and cost"
+    },
+    {
+      "id": "the-paper",
+      "title": "The Paper interview",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34602429",
+      "type": "creator_interview",
+      "review_status": "written_content_reviewed",
+      "relevance": "Acting references, selections and post"
+    },
+    {
+      "id": "fost",
+      "title": "FoST interview",
+      "url": "https://www.21jingji.com/article/20261116/herald/72d81952e56a603bae6bf9dc684b77a9.html",
+      "type": "creator_interview",
+      "review_status": "written_content_reviewed",
+      "relevance": "Restrained acting, iterative direction and LibTV"
+    },
+    {
+      "id": "yangtze",
+      "title": "Yangtze Evening News interview",
+      "url": "https://www.yzwb.net/news/wy/202611/t20261128_417320.html",
+      "type": "creator_interview",
+      "review_status": "written_content_reviewed",
+      "relevance": "Understatement, character logic and a planned masterclass"
+    },
+    {
+      "id": "elephant",
+      "title": "Elephant News interview",
+      "url": "https://c.m.163.com/news/a/LCR4NN8Q0550B6IS.html",
+      "type": "creator_interview",
+      "review_status": "written_content_reviewed",
+      "relevance": "Character continuity and different decisions"
+    },
+    {
+      "id": "canvas-coverage",
+      "title": "LibTV canvas reporting",
+      "url": "https://c.m.163.com/news/a/LBN5E09G0531KHEM.html",
+      "type": "third_party_reporting",
+      "review_status": "written_content_reviewed",
+      "relevance": "Stills, reusable assets and pickups"
+    },
+    {
+      "id": "series-index",
+      "title": "Independent series index",
+      "url": "https://malfoid.me/creators/foyege",
+      "type": "navigation",
+      "review_status": "index_reviewed",
+      "relevance": "Links to creator posts and episodes"
+    },
+    {
+      "id": "night-shift",
+      "title": "The Night Shift Deep Dive",
+      "url": "https://youtu.be/HWnYgPags8A",
+      "type": "third_party_video",
+      "review_status": "metadata_verified",
+      "relevance": "Original discovery lead"
+    },
+    {
+      "id": "theoretically-planet-hell",
+      "title": "Planet Hell production notes",
+      "url": "https://theoreticallymedia.com/films/planet-hell-one-bullet/",
+      "type": "adjacent_creator_method",
+      "review_status": "written_content_reviewed",
+      "relevance": "Shared production record"
+    },
+    {
+      "id": "theoretically-story",
+      "title": "Gemini 4 Argon production account",
+      "url": "https://theoreticallymedia.com/blog/gemini-4-argon-tested-800-million-tokens/",
+      "type": "adjacent_creator_method",
+      "review_status": "written_content_reviewed",
+      "relevance": "Story-editing precedent"
+    },
+    {
+      "id": "theoretically-motion",
+      "title": "TheoreticallyMotion Control",
+      "url": "https://theoreticallymedia.com/tools/theoretically-motion-control/",
+      "type": "adjacent_creator_method",
+      "review_status": "written_content_reviewed",
+      "relevance": "Optional pose and depth references"
+    },
+    {
+      "id": "google-argon",
+      "title": "Google Gemini 4 Argon availability",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
+      "type": "vendor_documentation",
+      "review_status": "written_content_reviewed",
+      "relevance": "Gemini app availability"
+    }
+  ]
+}

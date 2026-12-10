@@ -26,9 +26,12 @@ These are reusable role instructions, not permanently running agents. Delegate o
 Brief -> source/beat map -> approved art registry -> shot specification -> platform-specific prompt and input bindings -> saved readback -> QA -> authorized render -> output inspection -> accepted take.
 Each handoff records inputs, artifact paths/hashes, decisions, remaining issues and the next owner. A failed render returns to the responsible role; it does not license a story rewrite.
 Track script/asset/prompt revisions together. Any change to their effective content invalidates the affected QA result. Keep previous accepted takes.
+
+Use the project packet and its scene, reference and take records as the production second brain. When the task calls for story notes, route the approved draft to [story editing](references/story-editing.md) and record accepted decisions before downstream work. Use [The Foy Way](references/foy-way.md) for scene-level performance, blocking and take selection. Route the relevant parts through the existing crew roles and keep the selected take range with the editorial handoff.
+
 No autonomous paid testing budget is implied by building the crew. Honor existing explicit generation authorization without repeatedly asking; otherwise finish the reviewable plan before requesting a spend decision. Never use a paid submit as capability discovery. Inspect an uncertain submission before retrying to avoid duplicate charges.
 For experiments use [experiment-protocol.md](references/experiment-protocol.md); results remain untested until outputs are actually reviewed.
 
-After a sequence has accepted takes, assemble before over-polishing isolated shots. Review coverage and pacing, repair demonstrated defects, then fine-cut and establish picture lock. New picture changes after lock require updating affected sound/color deliverables; this does not imply permission to spend or publish.
+For scenes headed to an edit, have editorial [review an early rough cut](references/foy-way.md#early-rough-cut-review) as soon as the exchange can be watched. Use available takes and clearly marked placeholders to test whether the turn, pacing, and continuity work before polishing shots. Record pickup, timing and repair decisions on the scene card, then move toward picture lock. New picture changes after lock require updating affected sound/color deliverables; this does not imply permission to spend or publish.
 
 For approved take repair or performance-guided character replacement, use [performance transfer](references/performance-transfer.md). Start with a direct edit candidate; add preprocessing only for a demonstrated need or authorized comparison. Preserve the selected project surface.

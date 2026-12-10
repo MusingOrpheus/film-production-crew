@@ -15,6 +15,7 @@ For every shot inspect:
 
 Check what changes during the shot and what the audience should feel at its end against the approved brief. Flag padding or incompatible actions, but retain motivated stillness and connected action stages; do not impose a twist or one-gesture rule.
 Distinguish first-frame composition from identity-only references. Confirm the input role matches the mode and that simplifying a first-frame prompt has not removed necessary staging, dialogue, voice or continuity. Missing angle coverage is a review concern, not automatic permission to replace assets.
+For an attached storyboard, confirm its binding is reference-only and the saved prompt includes the [storyboard reference instruction](../film-cinematographer/references/shot-brief.md#storyboard-references). In the rendered clip, check for storyboard cells, grid lines, or direct reuse of a storyboard panel as a frame.
 Audit speech, ambience, Foley and score separately: a no-dialogue beat may still need breathing and room tone. Check pauses and sound events against visible action, and ensure an all-audio-off setting does not erase approved sound.
 Check optional prompt rewriting and camera presets against the effective prompt and settings. Report unavailable effective-prompt evidence explicitly. Apply provider limits only to their own route; do not assume another platform's controls, interval editing or preservation guarantees exist here. For Wan source qualifications, see [the provider notes](../wan3-shot-director/references/openart-morphic-notes.md).
 

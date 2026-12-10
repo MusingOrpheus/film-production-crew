@@ -11,6 +11,16 @@ One or two sentences: current visible action and emotional purpose. Include enou
 ## ACTIVE REFERENCES
 For each actually visible character, location and necessary prop: exact platform handle, approved variant, role and only essential anchors. Identify offscreen voices separately from image requirements. Maintain an input ledger linking handles to actual media. A location plate need not dictate camera composition.
 
+### Storyboard references
+
+When a storyboard image is attached, bind it as a storyboard reference for shot planning. Use a separate approved still if the shot needs a first or last frame. Include this instruction in the generation prompt:
+
+```text
+Use <<<attached storyboard image>>> only as a storyboard reference. Do not use it as an actual video frame or directly reproduce the storyboard grid/cells.
+```
+
+When the provider supplies an attachment mention, replace the full placeholder with that mention and keep the rest of the wording intact.
+
 ## LOCATION MAP AND EYELINES
 Camera side and axis; stable landmarks; foreground/midground/background; screen positions; body orientation and gaze targets; anatomical hand/prop states. If the camera crosses the axis intentionally, state the new mapping.
 

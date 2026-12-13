@@ -9,3 +9,5 @@ This is a proposed evaluation method, not a vendor guarantee.
 7. Compare models twice when affordable: same brief/inputs for baseline, then each model's own optimized format with equivalent creative intent. Do not mislabel unequal-duration or differently conditioned runs as controlled comparisons.
 8. Maintain project-independent evidence records: source URL/date, exact model/provider, mode/settings, prompt available?, inputs available?, output inspected how?, sample count, reported finding, our observation, limitations and next validation.
 Promote a technique from candidate to locally supported only after recording the local result. Provider-specific limitations do not become global model limitations.
+
+For [the first Foy Way trial](foy-way.md#first-project-trial), use the same approved script for both production approaches and count prep and diagnostic generations in the comparison. Record any separate story revision in the scene log. After comparing whole workflows, isolate a specific change, such as the map or a listener cue, before attributing a gain to it.

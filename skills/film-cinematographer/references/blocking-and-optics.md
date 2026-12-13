@@ -16,3 +16,5 @@ Optional staging reference:
 
 Optics baked into a location plate are a creator-reported control worth a bounded comparison, not a universal solution. Avoid conflating aspect ratio with optical behavior. Check whether a baked shallow focus or distorted frame hinders reverse angles or focus changes.
 Do not import Midjourney-style flags (such as --v or --stylize) into another image tool, or seed-specific absolute output rules into unrelated projects.
+
+For multi-person moving coverage, [The Foy Way](../../film-production-crew/references/foy-way.md#prepare-the-scene) uses an appearance binding for identity, a floor plan for room coordinates, and a blockout for camera route. Beat notes describe changing screen positions, gaze, actions and dialogue. When authorized, run a 3–5 second no-dialogue test through the risky action. First-frame errors point to the map or bindings. Drift after a move points to the camera route or conflicting beat instructions. Check eyelines against the axis when faces and positions hold.

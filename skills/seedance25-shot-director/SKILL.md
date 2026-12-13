@@ -12,4 +12,6 @@ Use named stages unless exact timing is requested or needed. Map references expl
 For a narrow edit, name the source master, requested replacements and preserved content. For extension, describe the boundary and new action without replaying the source. Preserve exact dialogue and approved story.
 Output prompt, parameters, input-role map, provider evidence/date and acceptance rubric. Review actual results before calling an optimization successful.
 
+For performance-led or moving ensemble dialogue, use the [Foy Way shot preparation](../film-production-crew/references/foy-way.md#prepare-the-scene). Foyege’s reported Seedance 2.5 workflow used LibTV. Treat the reference layout, short silent test and alternate readings as directing techniques. Verify the actual provider routes before choosing attachments, edits or audio controls.
+
 For performance transfer or character replacement from existing footage, read [the shared workflow](../film-production-crew/references/performance-transfer.md) and, when using Topview, [its compatibility notes](references/performance-transfer-topview.md). Distinguish actual draft completion from re-generation and upscaling; do not assume Seedance 2.0 Mini has 2.5 controls.

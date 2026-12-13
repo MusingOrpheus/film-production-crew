@@ -10,8 +10,9 @@ The twelve skills are reusable role instructions, not permanently running agents
 2. Create a project packet using [these fields](skills/film-production-crew/references/project-packet.md).
 3. Follow [the project setup guide](docs/project-setup.md).
 4. For Topview, read [the editor skill](skills/topview-script-editor/SKILL.md) and [production checks learned in practice](docs/topview-production-checks.md).
+5. For story, performance and blocking, start with [The Foy Way](#the-foy-way).
 
-On the original workstation, all twelve skills are already installed in Codex. Invoke `$film-production-crew` and identify the project, source, intended result, and allowed actions. On another setup, install or provide the complete twelve-folder set in `skills/` together so sibling links remain valid. An agent can also read the coordinator directly from a clone of this repository. Application access still requires the appropriate connected tools; these files alone do not provide accounts, rendering APIs, or spending authorization.
+Invoke `$film-production-crew` from an installation of the crew skills and identify the project, source, intended result, and allowed actions. The Foy Way is a reference within that skill. Install or refresh the complete twelve-folder set in `skills/` from the revision you want to use so sibling links remain valid. An agent can also read the coordinator directly from a clone. Application access still requires the appropriate connected tools; these files alone do not provide accounts, rendering APIs, or spending authorization.
 
 ## Crew and model profiles
 
@@ -32,6 +33,15 @@ On the original workstation, all twelve skills are already installed in Codex. I
 
 Model names and available controls must be verified in the chosen provider. A profile is not evidence that every platform offers that version or accepts the same inputs.
 
+## The Foy Way
+
+[Read the full Foy Way playbook](skills/film-production-crew/references/foy-way-playbook.md) for all six lessons, crew exercises, the Gemini prompt, a worked scene card and a pilot. Invoke `$film-production-crew` and ask for **The Foy Way** to use it from an updated installation of the crew skills. [Draft PR #1](https://github.com/MusingOrpheus/film-production-crew/pull/1) tracks the GitHub integration.
+
+- [Crew workflow and early rough-cut review](skills/film-production-crew/references/foy-way.md)
+- [Gemini story editing](skills/film-production-crew/references/story-editing.md) and [project packet](skills/film-production-crew/references/project-packet.md)
+- [Shot brief and storyboard reference rule](skills/film-cinematographer/references/shot-brief.md#storyboard-references)
+- [Foyege research and viewing list](research/foyege-source-review.md) and [web source manifest](research/foyege-source-manifest.json)
+
 ## Templates and research
 
 - [Shot brief](skills/film-cinematographer/references/shot-brief.md)
@@ -41,6 +51,8 @@ Model names and available controls must be verified in the chosen provider. A pr
 - [QA contract](skills/film-production-qa/references/preflight-contract.md)
 - [Creator-source review](research/creator-source-review.md)
 - [Source names and hashes](research/source-manifest.json)
+- [Foyege research and viewing list](research/foyege-source-review.md)
+- [Foyege web source manifest](research/foyege-source-manifest.json)
 - [Wan field notes and evidence levels](skills/wan3-shot-director/references/field-notes.md)
 - [Optional performance transfer and take repair](skills/film-production-crew/references/performance-transfer.md)
 - [Topview compatibility for performance transfer](skills/seedance25-shot-director/references/performance-transfer-topview.md)

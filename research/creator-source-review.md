@@ -21,3 +21,5 @@ A portable crew must carry those states and causal sound/light changes without i
 ## Evidence policy
 Official adapter documentation establishes advertised controls. A creator prompt paired with a result suggests a technique; it does not establish repeatability or model transfer. A successful unrelated film does not prove a reusable prompt wins on our scene.
 Wan-specific primary experiments and their limitations are recorded in ../skills/wan3-shot-director/references/field-notes.md. Seedance and H3 profiles link their vendor/provider sources. Record each local result with settings, inputs, prompt, accepted/rejected reason and cost before promoting a hypothesis to a default.
+
+The December 2026 [Foyege review](foyege-source-review.md) covers his written lessons, production interviews and public viewing leads. Its [web source manifest](foyege-source-manifest.json) records review status separately from the archived-file hashes in [the original manifest](source-manifest.json).

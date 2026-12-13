@@ -11,6 +11,16 @@ One or two sentences: current visible action and emotional purpose. Include enou
 ## ACTIVE REFERENCES
 For each actually visible character, location and necessary prop: exact platform handle, approved variant, role and only essential anchors. Identify offscreen voices separately from image requirements. Maintain an input ledger linking handles to actual media. A location plate need not dictate camera composition.
 
+### Storyboard references
+
+When a storyboard image is attached, bind it as a storyboard reference for shot planning. Use a separate approved still if the shot needs a first or last frame. Include this instruction in the generation prompt:
+
+```text
+Use <<<attached storyboard image>>> only as a storyboard reference. Do not use it as an actual video frame or directly reproduce the storyboard grid/cells.
+```
+
+When the provider supplies an attachment mention, replace the full placeholder with that mention and keep the rest of the wording intact.
+
 ## LOCATION MAP AND EYELINES
 Camera side and axis; stable landmarks; foreground/midground/background; screen positions; body orientation and gaze targets; anatomical hand/prop states. If the camera crosses the axis intentionally, state the new mapping.
 
@@ -21,9 +31,12 @@ What is already visible and doing what at entry? Single continuous take or speci
 Use causal stages by default; add approximate intervals for precise cuts or speech. Per segment: framing, camera/focus outcome, action, actor task, listening response, state carried into the next segment.
 The total must fit the requested clip, including reactions and edit handles. Do not duplicate the full dialogue in every block.
 
+For the [Foy Way handoff](../../film-production-crew/references/foy-way.md#keep-one-scene-record), give each important response a specific trigger, visible or audible change and outgoing state. Link the overhead plan or blockout when it helps. Keep fixed world positions in the map so this section can focus on what changes during the shot.
+
 ## DIALOGUE
 One canonical speaker/line list with on/offscreen status, delivery and time window when needed. An interruption must actually overlap the previous interval; if the desired effect is a reply after a beat, say so.
 Spoken duration comes from performance, not line count. Separate overlapping action from additional silence to avoid double counting.
+Record the outgoing speaker’s tail, what prompts the listener to enter and which breath, gaze or sound must carry through the cut when that handoff matters.
 
 ## AUDIO LOCKS AND SOUND
 Load exact approved Voice Bible blocks for speakers. Separate scene delivery from vocal identity. Record room tone, causal effects and score if requested. Native syntax belongs to the model adapter.

@@ -29,6 +29,8 @@ Track script/asset/prompt revisions together. Any change to their effective cont
 
 Use the project packet and its scene, reference and take records as the production second brain. When the task calls for story notes, route the approved draft to [story editing](references/story-editing.md) and record accepted decisions before downstream work. Use [The Foy Way](references/foy-way.md) for scene-level performance, blocking and take selection. Route the relevant parts through the existing crew roles and keep the selected take range with the editorial handoff.
 
+When the user asks for the full Foy Way guide, exercises or source material, open [the full playbook](references/foy-way-playbook.md). It includes the Gemini prompt, worked scene card, copyable shot brief and pilot.
+
 No autonomous paid testing budget is implied by building the crew. Honor existing explicit generation authorization without repeatedly asking; otherwise finish the reviewable plan before requesting a spend decision. Never use a paid submit as capability discovery. Inspect an uncertain submission before retrying to avoid duplicate charges.
 For experiments use [experiment-protocol.md](references/experiment-protocol.md); results remain untested until outputs are actually reviewed.
 

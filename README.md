@@ -10,9 +10,9 @@ The twelve skills are reusable role instructions, not permanently running agents
 2. Create a project packet using [these fields](skills/film-production-crew/references/project-packet.md).
 3. Follow [the project setup guide](docs/project-setup.md).
 4. For Topview, read [the editor skill](skills/topview-script-editor/SKILL.md) and [production checks learned in practice](docs/topview-production-checks.md).
-5. For story diagnosis or a performance and blocking pass, use [Gemini story editing](skills/film-production-crew/references/story-editing.md) and [The Foy Way](skills/film-production-crew/references/foy-way.md).
+5. For performance and blocking, use [The Foy Way workflow](skills/film-production-crew/references/foy-way.md). The [full Foy Way playbook](skills/film-production-crew/references/foy-way-playbook.md) includes the six lessons, exercises, templates and source notes. Use [Gemini story editing](skills/film-production-crew/references/story-editing.md) for a story pass.
 
-On the original workstation, all twelve skills are already installed in Codex. Invoke `$film-production-crew` and identify the project, source, intended result, and allowed actions. On another setup, install or provide the complete twelve-folder set in `skills/` together so sibling links remain valid. An agent can also read the coordinator directly from a clone of this repository. Application access still requires the appropriate connected tools; these files alone do not provide accounts, rendering APIs, or spending authorization.
+Invoke `$film-production-crew` from an installation of the crew skills and identify the project, source, intended result, and allowed actions. The Foy Way is a reference within that skill. Install or refresh the complete twelve-folder set in `skills/` from the revision you want to use so sibling links remain valid. An agent can also read the coordinator directly from a clone. Application access still requires the appropriate connected tools; these files alone do not provide accounts, rendering APIs, or spending authorization.
 
 ## Crew and model profiles
 

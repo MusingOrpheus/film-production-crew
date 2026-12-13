@@ -28,4 +28,4 @@ Use the roles that help the task. Delegation depends on user authorization and a
 
 Put general methods and verified provider lessons in this hub. Keep story facts, character biographies, media, URLs/IDs, budgets and review evidence in the individual project. Do not copy a previous project's look or cast into a new brief by default.
 
-On another machine, clone the private repository with an authorized GitHub account and provide its complete `skills/` set to the agent environment. Preserve all sibling directories and reference files. Follow that environment's current skill-installation process; the existing local installation remains separate from this source checkout.
+Clone the repository and provide its complete `skills/` set to the agent environment. Preserve all sibling directories and reference files. To refresh an existing installation, follow that environment’s skill-installation process and use the same revision for all twelve folders. Verify that the installed `film-production-crew/references/` contains `foy-way-playbook.md` and that the coordinator links to it. Updating a source checkout does not refresh files copied into a separate installation.

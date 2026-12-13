@@ -2,6 +2,8 @@
 
 The Foy Way is the crew’s name for an adaptation of Foyege’s public filmmaking lessons and interviews. It connects story decisions to observable performance, reusable references, shot geography and the edit. Use the parts that address the scene’s actual risks. A simple close-up can remain a simple close-up. Treat model-dependent results as candidates for a [bounded experiment](experiment-protocol.md). [Foyege’s six lessons](https://vibeshot.club/courses/foyege-ai-filmmaking-tutorials)
 
+See [the full Foy Way playbook](foy-way-playbook.md) for the six lessons, crew exercises, templates and viewing list.
+
 ## Prepare the scene
 
 1. **Work out what changes.** In an opening, look for an immediate objective, a concrete obstacle, a consequence of delay and evidence the audience can see or hear. Give exposition a job in the character’s decision. Use the approved script to map what the audience learns and where a reaction, insert or wider frame would change what they understand. For an authorized story pass, use [story editing](story-editing.md).

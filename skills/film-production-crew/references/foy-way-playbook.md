@@ -1,6 +1,17 @@
-# The Foy Way Research and Crew Playbook
+# The Foy Way
 
-[Day-to-day crew workflow](foy-way.md) · [Early rough-cut review](foy-way.md#early-rough-cut-review) · [Storyboard reference rule](../../film-cinematographer/references/shot-brief.md#storyboard-references)
+Use this playbook from [$film-production-crew](../SKILL.md). The repository integration is tracked in [draft PR #1](https://github.com/MusingOrpheus/film-production-crew/pull/1).
+
+| What you need | Crew reference |
+| --- | --- |
+| Apply the workflow to a scene | [Crew workflow](foy-way.md) · [Project packet](project-packet.md) |
+| Edit the story | [Gemini story-editing guide](story-editing.md) |
+| Direct performance and staging | [Creator methods](../../film-performance-director/references/creator-methods.md) · [Blocking and optics](../../film-cinematographer/references/blocking-and-optics.md) |
+| Prepare a shot from a storyboard | [Shot brief and storyboard reference rule](../../film-cinematographer/references/shot-brief.md#storyboard-references) |
+| Review a cut or compare approaches | [Early rough-cut review](foy-way.md#early-rough-cut-review) · [Experiment protocol](experiment-protocol.md) |
+| Read the supporting research | [Foyege source review](../../../research/foyege-source-review.md) · [Web source manifest](../../../research/foyege-source-manifest.json) |
+
+If your installation contains only the `skills/` folders, open the repository’s research files from [PR #1’s Files changed tab](https://github.com/MusingOrpheus/film-production-crew/pull/1/files).
 
 **The Foy Way** is our working title for a crew workflow inspired by Foyege’s public teaching and production interviews. The crew decides what changes in the scene, how the actors show it, and what coverage will make it legible. Gemini helps review the story. The production second brain stores the approved choices and gives everyone the same script, references, and take history. [Foyege’s course](https://vibeshot.club/courses/foyege-ai-filmmaking-tutorials) · [Theoretically Studio production record](https://theoreticallymedia.com/films/planet-hell-one-bullet/)
 

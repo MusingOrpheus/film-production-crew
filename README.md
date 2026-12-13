@@ -10,7 +10,7 @@ The twelve skills are reusable role instructions, not permanently running agents
 2. Create a project packet using [these fields](skills/film-production-crew/references/project-packet.md).
 3. Follow [the project setup guide](docs/project-setup.md).
 4. For Topview, read [the editor skill](skills/topview-script-editor/SKILL.md) and [production checks learned in practice](docs/topview-production-checks.md).
-5. For performance and blocking, use [The Foy Way workflow](skills/film-production-crew/references/foy-way.md). The [full Foy Way playbook](skills/film-production-crew/references/foy-way-playbook.md) includes the six lessons, exercises, templates and source notes. Use [Gemini story editing](skills/film-production-crew/references/story-editing.md) for a story pass.
+5. For story, performance and blocking, start with [The Foy Way](#the-foy-way).
 
 Invoke `$film-production-crew` from an installation of the crew skills and identify the project, source, intended result, and allowed actions. The Foy Way is a reference within that skill. Install or refresh the complete twelve-folder set in `skills/` from the revision you want to use so sibling links remain valid. An agent can also read the coordinator directly from a clone. Application access still requires the appropriate connected tools; these files alone do not provide accounts, rendering APIs, or spending authorization.
 
@@ -32,6 +32,15 @@ Invoke `$film-production-crew` from an installation of the crew skills and ident
 | [MiniMax H3](skills/minimax-h3-shot-director/SKILL.md) | Model-specific shot preparation |
 
 Model names and available controls must be verified in the chosen provider. A profile is not evidence that every platform offers that version or accepts the same inputs.
+
+## The Foy Way
+
+[Read the full Foy Way playbook](skills/film-production-crew/references/foy-way-playbook.md) for all six lessons, crew exercises, the Gemini prompt, a worked scene card and a pilot. Invoke `$film-production-crew` and ask for **The Foy Way** to use it from an updated installation of the crew skills. [Draft PR #1](https://github.com/MusingOrpheus/film-production-crew/pull/1) tracks the GitHub integration.
+
+- [Crew workflow and early rough-cut review](skills/film-production-crew/references/foy-way.md)
+- [Gemini story editing](skills/film-production-crew/references/story-editing.md) and [project packet](skills/film-production-crew/references/project-packet.md)
+- [Shot brief and storyboard reference rule](skills/film-cinematographer/references/shot-brief.md#storyboard-references)
+- [Foyege research and viewing list](research/foyege-source-review.md) and [web source manifest](research/foyege-source-manifest.json)
 
 ## Templates and research
 
